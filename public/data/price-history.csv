@@ -811,3 +811,20 @@ date,part_key,item,pcpartpicker_lowest,newegg_sold_by_newegg,cost_basis,notes
 2026-11-29,case_lancool207,Lian Li Lancool 207,72.99,,82.99,same as site 82.99: PCPartPicker 72.99 is Newegg after a -10.00 promo code (as on previous days); cost basis = 82.99
 2026-11-29,case_north,Fractal Design North,115.99,,115.99,"same as site 115.99: PCPartPicker lowest 115.99 in stock (black, glass)"
 2026-11-29,os_win11home,Windows 11 Home OEM,119.99,,129.99,"same as site 129.99: PCPartPicker 119.99 is Newegg 129.99 after a -10.00 promo code, not counted"
+2026-11-30,cpu_9600x,AMD Ryzen 5 9600X,169.00,,173.30,"DOWN 0.4% (under the 5% trigger): PCPartPicker 169.00 is Newegg after promo code BFF34, not counted; cheapest in stock without a code is Amazon 173.30 (B&H 173.99). Best Buy API skipped: ~/.config/framefoundry/bestbuy_api_key is missing"
+2026-11-30,cpu_9800x3d,AMD Ryzen 7 9800X3D,399.00,439.99,399.00,"same as site 399.00: Newegg 439.99 sold by Newegg is BACKORDERED (day 2) - basis switched to pcpp. Cheapest in stock new: B&H 399.00. PCPartPicker store table: B&H 399.00, Amazon 410.00, Staples 463.99, MemoryC 476.50, Best Buy 479.00, all in stock"
+2026-11-30,cpu_7800x3d,AMD Ryzen 7 7800X3D,339.00,,339.00,same as site 339.00 (upsell only): PCPartPicker lowest 339.00 in stock
+2026-11-30,cooler_pa120se,Thermalright Peerless Assassin 120 SE,34.90,,34.90,"same as site 34.90 (PA120 SE black 31.12, ARGB 36.90, WHITE ARGB 38.59 and V3 34.90 are other models)"
+2026-11-30,cooler_drp5,be quiet! Dark Rock Pro 5,69.90,,69.90,same as site 69.90: PCPartPicker lowest 69.90
+2026-11-30,mb_b850,MSI PRO B850-S WIFI6E,139.99,,139.99,same as site 139.99: PCPartPicker lowest 139.99 in stock
+2026-11-30,ram_16gb,TeamGroup T-Force Vulcan 16GB (2x8) DDR5-6000 CL38,269.99,269.99,269.99,"same as site 269.99: Newegg FLBD516G6000HC38ADC01 269.99 sold by Newegg, add to cart available; PCPartPicker 269.99"
+2026-11-30,ram_32gb,Corsair Vengeance 32GB (2x16) DDR5-6000 CL36,474.99,,474.99,same as site 474.99: PCPartPicker lowest 474.99 in stock
+2026-11-30,gpu_9060xt,Sapphire PULSE Radeon RX 9060 XT 16GB,749.99,,749.99,same as site 749.99: PCPartPicker Sapphire PULSE 749.99 in stock
+2026-11-30,gpu_9070xt,PowerColor Reaper Radeon RX 9070 XT 16GB,,1049.99,1049.99,"same as site 1049.99: Newegg RX9070XT 16G-A 1,049.99 sold by Newegg, add to cart available"
+2026-11-30,gpu_5070ti,PNY OC GeForce RTX 5070 Ti 16GB,1479.99,,1479.99,"same as site 1,479.99: PCPartPicker PNY OC 1,479.99 in stock (chipset filter)"
+2026-11-30,ssd_1tb,Kingston NV3 1TB (SNV3S/1000G),158.96,139.99,158.96,"UP 13.6%: Newegg 139.99 sold by Newegg is now BACKORDERED (N82E16820242902). Cheapest in stock new: Amazon 158.96 (via PCPartPicker store table; Amazon blocks the automated browser). Also MemoryC 191.66, Adorama 215.99 in stock"
+2026-11-30,ssd_2tb,WD_BLACK SN7100 2TB (WDS200T4X0E),337.99,,337.99,same as site 337.99: PCPartPicker lowest 337.99 in stock
+2026-11-30,psu_850,Thermaltake Toughpower GF1 850W (PS-TPD-0850FNFAGU-P),74.99,,74.99,same as site 74.99: PCPartPicker GF1 (2024) 850W 74.99
+2026-11-30,case_lancool207,Lian Li Lancool 207,72.99,,82.99,same as site 82.99: PCPartPicker 72.99 is Newegg after a -10.00 promo code (as on previous days); cost basis = 82.99
+2026-11-30,case_north,Fractal Design North,115.99,,115.99,"same as site 115.99: PCPartPicker lowest 115.99 in stock (black, glass)"
+2026-11-30,os_win11home,Windows 11 Home OEM,119.99,,129.99,"same as site 129.99: PCPartPicker 119.99 is Newegg 129.99 after a -10.00 promo code, not counted"
