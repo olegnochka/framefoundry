@@ -15,7 +15,7 @@
       "category": "Processor (CPU)",
       "item": "AMD Ryzen 5 9600X",
       "basis": "pcpp",
-      "site_price": 173.3
+      "site_price": 173.99
     },
     "cpu_9800x3d": {
       "category": "Processor (CPU)",
@@ -102,7 +102,7 @@
       "category": "Storage (SSD)",
       "item": "WD_BLACK SN7100 2TB NVMe",
       "basis": "pcpp",
-      "site_price": 337.99
+      "site_price": 329.99
     },
     "psu_850": {
       "category": "Power supply (PSU)",
@@ -110,7 +110,7 @@
       "mpn": "PS-TPD-0850FNFAGU-P",
       "match_note": "Black, US plug. NOT the white Snow Edition / EU listing (B09QHTRYZ4). Amazon ASIN B0CKY88GMT.",
       "basis": "pcpp",
-      "site_price": 74.99
+      "site_price": 109.94
     },
     "case_lancool207": {
       "category": "Case",
@@ -134,8 +134,8 @@
   "builds": {
     "mainstream": {
       "name": "Mainstream",
-      "set_price": 2199,
-      "priced_on": "2026-11-30",
+      "set_price": 2299,
+      "priced_on": "2026-12-01",
       "assembly_label": "Standard assembly",
       "assembly": 249,
       "packaging": 50,
@@ -155,7 +155,7 @@
     "performance": {
       "name": "Performance",
       "set_price": 2799,
-      "priced_on": "2026-11-30",
+      "priced_on": "2026-12-01",
       "assembly_label": "Standard assembly",
       "assembly": 249,
       "packaging": 55,
@@ -175,7 +175,7 @@
     "quiet-creator": {
       "name": "Quiet Creator",
       "set_price": 3899,
-      "priced_on": "2026-11-30",
+      "priced_on": "2026-12-01",
       "assembly_label": "Premium assembly (quiet tuning)",
       "assembly": 399,
       "packaging": 85,
