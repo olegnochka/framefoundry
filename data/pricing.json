@@ -80,8 +80,8 @@
       "category": "Graphics card (GPU)",
       "item": "PowerColor Reaper Radeon RX 9070 XT 16GB",
       "mpn": "RX9070XT 16G-A",
-      "match_note": "2026-10-30 (Oleg OK'd cheaper equivalents): replaces the Sapphire PULSE ($1,049.99 at Newegg). Reaper $919.99 sold by Newegg, in stock (Amazon $919.99 too). 304 mm with bracket, 2-slot (Lancool 207 fits 375 mm), 2x PCIe 8-pin. Hellhound OC now $1,287 at Amazon - not used.",
-      "basis": "newegg",
+      "match_note": "2026-10-30 (Oleg OK'd cheaper equivalents): replaces the Sapphire PULSE ($1,049.99 at Newegg). Reaper $919.99 sold by Newegg, in stock (Amazon $919.99 too). 304 mm with bracket, 2-slot (Lancool 207 fits 375 mm), 2x PCIe 8-pin. Hellhound OC now $1,287 at Amazon - not used. 2026-12-03: price source switched from Newegg to PCPartPicker - Newegg's own stock of RX9070XT 16G-A was out 2 days in a row (Dec 2-3).",
+      "basis": "pcpp",
       "site_price": 1039.95
     },
     "gpu_5070ti": {
