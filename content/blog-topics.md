@@ -27,6 +27,6 @@ Oleg can add, reorder or delete topics any time. Mix the categories; keep it use
 - [x] 2026-12-01 How much graphics card memory (VRAM) do you need in 2026? (2026-12-01-how-much-vram-gaming-2026.md)
 - [x] 2026-12-03 Moving your games, saves and files to a new PC safely (2026-12-03-move-games-files-to-new-pc.md)
 - [x] 2026-12-05 Ryzen 5 9600X vs Ryzen 7 9800X3D: who needs the bigger chip (2026-12-05-ryzen-9600x-vs-9800x3d.md)
+- [x] 2026-12-07 What to do with your old PC: reuse, hand it down, or recycle in LA (2026-12-07-old-pc-reuse-hand-down-recycle.md)
 
 ## Up next
-- [ ] What to do with your old PC: reuse, hand down, or recycle it in LA
