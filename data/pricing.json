@@ -15,13 +15,13 @@
       "category": "Processor (CPU)",
       "item": "AMD Ryzen 5 9600X",
       "basis": "pcpp",
-      "site_price": 170.91
+      "site_price": 173.99
     },
     "cpu_9800x3d": {
       "category": "Processor (CPU)",
       "item": "AMD Ryzen 7 9800X3D",
       "basis": "pcpp",
-      "site_price": 399.0,
+      "site_price": 379.99,
       "match_note": "2026-11-30: price source switched from Newegg to PCPartPicker - Newegg's own 9800X3D (N82E16819113877) was backordered 2 days in a row (Nov 29-30); PCPartPicker lowest in stock = B&H 399.00."
     },
     "cpu_7800x3d": {
@@ -82,7 +82,7 @@
       "mpn": "RX9070XT 16G-A",
       "match_note": "2026-10-30 (Oleg OK'd cheaper equivalents): replaces the Sapphire PULSE ($1,049.99 at Newegg). Reaper $919.99 sold by Newegg, in stock (Amazon $919.99 too). 304 mm with bracket, 2-slot (Lancool 207 fits 375 mm), 2x PCIe 8-pin. Hellhound OC now $1,287 at Amazon - not used. 2026-12-03: price source switched from Newegg to PCPartPicker - Newegg's own stock of RX9070XT 16G-A was out 2 days in a row (Dec 2-3).",
       "basis": "pcpp",
-      "site_price": 1039.95
+      "site_price": 1199.99
     },
     "gpu_5070ti": {
       "category": "Graphics card (GPU)",
@@ -134,8 +134,8 @@
   "builds": {
     "mainstream": {
       "name": "Mainstream",
-      "set_price": 2199,
-      "priced_on": "2026-12-02",
+      "set_price": 2299,
+      "priced_on": "2026-12-04",
       "assembly_label": "Standard assembly",
       "assembly": 249,
       "packaging": 50,
@@ -154,8 +154,8 @@
     },
     "performance": {
       "name": "Performance",
-      "set_price": 2799,
-      "priced_on": "2026-12-02",
+      "set_price": 2999,
+      "priced_on": "2026-12-04",
       "assembly_label": "Standard assembly",
       "assembly": 249,
       "packaging": 55,
@@ -174,8 +174,8 @@
     },
     "quiet-creator": {
       "name": "Quiet Creator",
-      "set_price": 3999,
-      "priced_on": "2026-12-02",
+      "set_price": 3899,
+      "priced_on": "2026-12-04",
       "assembly_label": "Premium assembly (quiet tuning)",
       "assembly": 399,
       "packaging": 85,
