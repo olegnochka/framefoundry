@@ -1,20 +1,15 @@
 # Frame Foundry - Netlify config
+# PARKED 2026-12-07: the site is closed. Only the closed page in closed/ is served and
+# no functions are deployed (no checkout, AI chat, forms or webhooks).
+# To reopen: restore the previous version of this file (git log -- netlify.toml).
 [build]
-  publish = "public"
+  publish = "closed"
 
 [functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
+  directory = "closed-functions"
 
-# Friendly API paths for the site's scripts
+# Every other address shows the closed page with a 404 status
 [[redirects]]
-  from = "/api/*"
-  to = "/.netlify/functions/:splat"
-  status = 200
-
-[[headers]]
-  for = "/data/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-    Access-Control-Allow-Origin = "*"
-    Cache-Control = "public, max-age=300"
+  from = "/*"
+  to = "/index.html"
+  status = 404
