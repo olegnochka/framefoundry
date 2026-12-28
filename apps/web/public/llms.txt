@@ -1,0 +1,57 @@
+# Frame Foundry
+
+> Agent-first Remotion launch video compositions and matching interactive `motion/react` web embeds, distributed via a shadcn CLI 3.0 registry, open Agent Skill, and MCP server.
+
+- Website: https://framefoundrypc.com
+- Examples gallery: https://framefoundrypc.com/examples
+- License portal: https://framefoundrypc.com/license
+- Public registry index: https://framefoundrypc.com/r
+- GitHub: https://github.com/olegnochka/framefoundry
+- Contact / Support: hello@framefoundrypc.com
+- Operator: Pacific Front Desk LLC (California, US)
+
+## Registry Setup (`components.json`)
+
+```json
+{
+  "registries": {
+    "@framefoundry": {
+      "url": "https://framefoundrypc.com/r/{name}.json",
+      "headers": {
+        "Authorization": "Bearer ${FRAMEFOUNDRY_LICENSE_KEY}"
+      }
+    }
+  }
+}
+```
+
+Free MIT templates install without a license key. Pro templates require `Authorization: Bearer ${FRAMEFOUNDRY_LICENSE_KEY}`.
+
+## Templates (12 total · 36 curated examples)
+
+### Free (MIT)
+- `hero-launch-reveal` (Remotion) — Kinetic headline + floating dark browser stage
+- `cursor-walkthrough` (Remotion) — Smooth pointer clicks with ripple & spotlight zoom
+- `terminal-cli-demo` (Remotion) — Typed CLI install animation + completion toast
+- `bento-feature-showcase` (Remotion) — Staggered 4-card Bento grid with animated bars
+- `changelog-card-reel` (Remotion) — Punchy release-notes card built for X & LinkedIn
+- `metric-counter-reveal` (Remotion) — Spring count-up milestone clip with delta pill
+- `interactive-browser-stage` (Web Embed) — Live tabbed hero frame with hotspot popover
+- `before-after-compare` (Web Embed) — Draggable slider contrasting old vs new UI
+
+### Pro (One-Time License)
+- `saas-full-launch-trailer` (Remotion) — 5-scene choreographed product launch film
+- `benchmark-bar-race` (Remotion) — Animated competitor comparison + winner badge
+- `mobile-app-3d-orbit` (Remotion) — Perspective phone frame + floating glass alerts
+- `interactive-product-tour` (Web Embed) — Auto-advancing hero tour with clickable rail
+
+## Pricing
+- Free (MIT): $0 — 8 templates, Agent Skill, public registry
+- Pro Solo (Lifetime): $99 early bird ($149 regular) — all 12+ templates, unlimited commercial projects
+- Pro Team (Lifetime): $299 early bird ($399 regular) — up to 10 developers, client/agency rights
+
+## MCP Tools (`@framefoundry/mcp`)
+- `list_templates` — filter by format (`remotion` | `embed`), tier (`free` | `pro`), or keyword
+- `get_template_schema` — fetch Zod-backed prop schema, defaults, dimensions, and 3 curated examples
+- `install_template` — pull registry item JSON from `https://framefoundrypc.com/r/{slug}.json`
+- `generate_render_command` — validate props and output exact `npx remotion render` command
