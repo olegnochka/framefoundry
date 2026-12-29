@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@source "../../../../packages/templates/src";
+
+:root {
+  --font-display: "Space Grotesk";
+  --font-sans: "Inter";
+  --font-mono: "JetBrains Mono";
+  --rk-bg: #09090b;
+  --rk-surface: #111114;
+  --rk-surface-elevated: #17171c;
+  --rk-border: #222227;
+  --rk-foreground: #fafafa;
+  --rk-muted: #a1a1aa;
+  --rk-accent: #f59e0b;
+  --rk-emerald: #10b981;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--rk-bg);
+  color: var(--rk-foreground);
+}
+
+body {
+  background-color: var(--rk-bg);
+  color: var(--rk-foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle architectural grid background */
+.rk-grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}

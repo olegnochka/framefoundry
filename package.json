@@ -1,10 +1,23 @@
 {
-  "name": "framefoundry-site",
+  "name": "reelkit-monorepo",
   "private": true,
-  "type": "module",
-  "description": "Frame Foundry website + Netlify Functions (chat, checkout, Slack alerts)",
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.134.0",
-    "stripe": "^23.0.0"
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web",
+    "packages/templates",
+    "packages/mcp-server"
+  ],
+  "scripts": {
+    "build:registry": "npm run build:registry --workspace=@reelkit/templates",
+    "dev": "npm run build:registry && npm run dev --workspace=@reelkit/web",
+    "build": "npm run build:registry && npm run build --workspace=@reelkit/mcp && npm run build --workspace=@reelkit/web",
+    "typecheck": "npm run typecheck --workspace=@reelkit/templates && npm run typecheck --workspace=@reelkit/mcp && npm run typecheck --workspace=@reelkit/web",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
   }
 }

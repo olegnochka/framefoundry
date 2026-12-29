@@ -1,4 +1,9 @@
-.DS_Store
-node_modules/
-.netlify/
+node_modules
+.next
+dist
+out
+coverage
+.env.local
 .env
+*.log
+.DS_Store
